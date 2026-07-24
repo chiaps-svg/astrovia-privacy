@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Privacy Policy - Astrovia</title>
+<style>
+body {
+    font-family: Arial, sans-serif;
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 20px;
+    line-height: 1.6;
+    color: #333;
+}
+h1, h2 {
+    color: #1a237e;
+}
+</style>
+</head>
+
+<body>
+
+<h1>Privacy Policy - Astrovia</h1>
+
+<p>
+Ultimo aggiornamento: luglio 2026
+</p>
+
+<p>
+Astrovia è un'applicazione Android dedicata all'astrologia e alla generazione di temi natali,
+transiti e compatibilità astrologiche.
+</p>
+
+<h2>Dati raccolti</h2>
+
+<p>
+Astrovia può richiedere alcuni dati inseriti volontariamente dall'utente,
+come data, ora e luogo di nascita, necessari per il calcolo del tema natale.
+</p>
+
+<p>
+I dati utilizzati per i calcoli astrologici non vengono venduti,
+condivisi con terze parti o utilizzati per finalità pubblicitarie.
+</p>
+
+<h2>Utilizzo dei dati</h2>
+
+<p>
+I dati inseriti vengono utilizzati esclusivamente per fornire le funzionalità
+dell'applicazione.
+</p>
+
+<h2>Servizi di terze parti</h2>
+
+<p>
+L'app può utilizzare servizi tecnici necessari al suo funzionamento.
+Tali servizi possono trattare dati tecnici anonimi relativi al funzionamento
+dell'applicazione.
+</p>
+
+<h2>Sicurezza</h2>
+
+<p>
+Adottiamo misure ragionevoli per proteggere le informazioni trattate
+dall'applicazione.
+</p>
+
+<h2>Contatti</h2>
+
+<p>
+Per qualsiasi domanda relativa alla privacy è possibile contattare lo sviluppatore.
+</p>
+
+</body>
+</html>
